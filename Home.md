@@ -4,3 +4,4 @@ Welcome to the Melodify wiki!
 
 [Melodify Heroku]()
 + [MVP List](mvp-list)
++ [Schema](schema)
