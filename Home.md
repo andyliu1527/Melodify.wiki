@@ -3,5 +3,6 @@ Welcome to the Melodify wiki!
 ### Melodify Design Documents
 
 [Melodify Heroku]()
-+ [MVP List](mvp-list)
-+ [Schema](schema)
+- [MVP List](mvp-list)
+- [Schema](schema)
+- [Sample State](sample-state)
