@@ -1,2 +1,10 @@
 - `/`
   - `splash`
+- `/login`
+  - `LoginForm`
+- `/signup`
+  - `SignupForm`
+- `/library`
+  - `library/playlists`
+- `/search`
+  - `search`
