@@ -3,8 +3,8 @@ Welcome to the Melodify wiki!
 ### Melodify Design Documents
 
 [Melodify Heroku]()
-- [MVP List](mvp-list)
-- [Schema](schema)
-- [Sample State](sample-state)
-- [Frontend Routes](frontend-routes)
-- [Backend Routes](backend-routes)
+- [MVP List](MVP-List)
+- [Schema](Schema)
+- [Sample State](Sample-State)
+- [Frontend Routes](Frontend-Routes)
+- [Backend Routes](Backend-Routes)
