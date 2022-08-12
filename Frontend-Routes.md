@@ -5,9 +5,20 @@
 - `/signup`
   - `SignupForm`
 - `/library`
+  - `LibraryComponent`
   - `library/playlists`
+    - `PlaylistIndex`
+      - `library/playlist/:playlistId`
+        - `PlaylistIndexItem`
 - `/search`
-  - `search/song_id`
-  - `search/artist_id`
-  - `search/album_id`
-  - 
+  - `SearchBar`
+    - `/search/artists`
+      - `ArtistIndex`
+        - `ArtistIndexItem`
+    - `/search/albums`
+      - `AlbumsIndex`
+        - `AlbumsIndexItem`
+- `/artist/:artistId`
+  - `ArtistComponent`
+- `/albums/:albumId`
+  - `AlbumComponent`
