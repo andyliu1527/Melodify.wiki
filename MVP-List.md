@@ -11,12 +11,14 @@
 - Create a Playlist
 
 # 4. Search for songs
-- Users can search for songs or artists
+- Users can search for songs, artists, albums
+- Users can search for public playlists
 
 # 5. Liked Songs
 - Users can like songs and add it to their a Liked Songs Playlist
 
 # 6. Play songs
 - Users can play songs from their playlists or artist pages
+- Fluid music player functionality
 
 # 7. Production README.md
