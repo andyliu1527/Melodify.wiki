@@ -14,9 +14,9 @@
             1: {
                 id: 1,
                 name: "Darling",
-                artist_id: 2,
-                album_id: 10,
-                playlist_id: 1
+                artistId: 2,
+                albumId: 10,
+                playlistId: 1
             }
         },
         artists: {
@@ -29,14 +29,14 @@
             10: {
                 id: 10,
                 name: "Headliner",
-                artist_id: 2
+                artistId: 2
             }
         },
         playlists: {
             1: {
                 id: 1,
                 name: "khiphop",
-                user_id : 1
+                userId : 1
             }
         }
     },
