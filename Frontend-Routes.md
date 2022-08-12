@@ -7,4 +7,7 @@
 - `/library`
   - `library/playlists`
 - `/search`
-  - `search`
+  - `search/song_id`
+  - `search/artist_id`
+  - `search/album_id`
+  - 
